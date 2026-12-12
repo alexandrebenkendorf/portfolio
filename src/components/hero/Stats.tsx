@@ -28,6 +28,11 @@ export function Stats() {
   ];
 
   useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      // The final value is already in the markup — nothing to animate towards.
+      return;
+    }
+
     const statEls = Array.from(document.querySelectorAll<HTMLElement>('.stat-num'));
 
     if (!('IntersectionObserver' in window)) {

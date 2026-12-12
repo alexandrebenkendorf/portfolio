@@ -12,8 +12,10 @@ export function Stat({ target, suffix = '', label }: StatProps) {
         data-aos="fade-in"
         data-target={target}
         data-suffix={suffix}
+        aria-label={`${target}${suffix}`}
       >
-        0{suffix}
+        {target}
+        {suffix}
       </span>
       <span className="text-text-faint font-mono text-xs">{label}</span>
     </div>
