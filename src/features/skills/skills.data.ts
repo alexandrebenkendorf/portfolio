@@ -8,7 +8,16 @@ export const skillCategories: SkillCategory[] = [
   {
     id: 'frontend',
     label: 'Frontend',
-    tags: ['React', 'TypeScript', 'JavaScript', 'Vite', 'Redux', 'Module Federation'],
+    tags: [
+      'React',
+      'TypeScript',
+      'JavaScript',
+      'Vite',
+      'Redux',
+      'Module Federation',
+      'Accessibility (WCAG)',
+      'Performance',
+    ],
   },
   {
     id: 'architecture',

@@ -5,7 +5,7 @@ import { Button } from '@/shared/ui';
 import { useDevice } from '@/shared/hooks';
 
 const ENCODED_EMAIL = 'YWxleCtwb3J0Zm9saW9AYWxleGFuZHJlYmVua2VuZG9yZi5jb20=';
-const RESUME_PDF_PATH = encodeURI('/CV Alexandre Benkendorf - 2026 - en.pdf');
+const RESUME_PDF_PATH = '/cv-alexandre-benkendorf-en.pdf';
 
 export function ContactLinks() {
   const { t } = useTranslation();

@@ -56,7 +56,7 @@ describe('ContactLinks', () => {
 
     const resume = screen.getByRole('link', { name: /resume|cv/i });
     expect(resume).toHaveAttribute('download', 'Alexandre Benkendorf - CV.pdf');
-    expect(decodeURI(resume.getAttribute('href') ?? '')).toBe('/CV Alexandre Benkendorf - 2026 - en.pdf');
+    expect(resume).toHaveAttribute('href', '/cv-alexandre-benkendorf-en.pdf');
   });
 
   it('should open the mail client with the decoded address, not a plaintext one in the DOM', () => {
