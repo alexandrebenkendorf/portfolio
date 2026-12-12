@@ -141,9 +141,9 @@ export const experience: ExperienceEntry[] = [
   {
     id: 'ponta-grande-consulting',
     dateRange: 'Nov 2021 — Now',
-    title: 'Independent Consultant',
+    title: 'Senior Full-Stack Developer & Designer',
     company: 'Ponta Grande Resort',
-    companyMeta: '· Portugal',
+    companyMeta: '· Portugal · Independent Consultant',
     description: 'Continued supporting the resort as an independent consultant after leaving the full-time role.',
     tags: ['React', 'Django', 'Django REST Framework', 'PostgreSQL', 'Figma', 'Git', 'VPS Infrastructure'],
     bullets: [

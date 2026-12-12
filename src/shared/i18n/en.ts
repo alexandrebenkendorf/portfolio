@@ -139,8 +139,8 @@ export const en = {
     },
     'ponta-grande-consulting': {
       dateRange: 'Nov 2021 — Now',
-      title: 'Independent Consultant',
-      companyMeta: '· Portugal',
+      title: 'Senior Full-Stack Developer & Designer',
+      companyMeta: '· Portugal · Independent Consultant',
       description: 'Continued supporting the resort as an independent consultant after leaving the full-time role.',
       bullets: [
         'Delivered the most recent platform redesign in October 2026.',
