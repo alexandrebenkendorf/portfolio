@@ -139,6 +139,19 @@ export const experience: ExperienceEntry[] = [
     ],
   },
   {
+    id: 'ponta-grande-consulting',
+    dateRange: 'Nov 2021 — Now',
+    title: 'Independent Consultant',
+    company: 'Ponta Grande Resort',
+    companyMeta: '· Portugal',
+    description: 'Continued supporting the resort as an independent consultant after leaving the full-time role.',
+    tags: ['React', 'Django', 'Django REST Framework', 'PostgreSQL', 'Figma', 'Git', 'VPS Infrastructure'],
+    bullets: [
+      'Delivered the most recent platform redesign in October 2026',
+      'Continue providing independent consultancy to the resort on an ongoing basis since November 2021',
+    ],
+  },
+  {
     id: 'ponta-grande',
     dateRange: 'Aug 2018 — Oct 2021',
     title: 'Senior Full-Stack Developer & Designer',
@@ -164,9 +177,8 @@ export const experience: ExperienceEntry[] = [
     bullets: [
       "Independently architected and developed a React/Django Members PWA integrating bookings, billing, credits, and member exchanges with the resort's Aurora management system",
       'Digitized administrative, marketing, and sales workflows, including lead management, scheduling, digital contracts, and recruitment tools',
-      'Delivered three major platform redesigns, most recently in October 2026, modernizing the frontend, backend, and administration interface',
+      'Delivered three major platform redesigns, modernizing the frontend, backend, and administration interface',
       'Resolved critical booking race conditions using Django atomic transactions and Celery, while introducing service monitoring, credit auditing, and improved credit visibility',
-      'Continue providing independent consultancy to the resort on an ongoing basis since November 2021',
     ],
   },
   {

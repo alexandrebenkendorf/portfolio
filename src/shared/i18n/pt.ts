@@ -139,6 +139,16 @@ export const pt: typeof en = {
         'Implementei melhorias de acessibilidade WCAG e variantes de testes A/B com Dynamic Yield, em colaboração com as equipas de produto e design.',
       ],
     },
+    'ponta-grande-consulting': {
+      dateRange: 'Nov 2021 — Atual',
+      title: 'Independent Consultant',
+      companyMeta: '· Portugal',
+      description: 'Continuei a apoiar o resort como consultor independente após terminar o vínculo a tempo inteiro.',
+      bullets: [
+        'Entreguei o redesenho mais recente da plataforma em outubro de 2026.',
+        'Continuo a prestar consultoria independente ao resort desde novembro de 2021.',
+      ],
+    },
     'ponta-grande': {
       dateRange: 'Ago 2018 — Out 2021',
       title: 'Senior Full-Stack Developer & Designer',
@@ -148,9 +158,8 @@ export const pt: typeof en = {
       bullets: [
         'Arquitetei e desenvolvi de forma independente uma PWA de Membros em React/Django, integrando reservas, faturação, crédito e trocas entre membros com o sistema de gestão Aurora do resort.',
         'Digitalizei fluxos administrativos, de marketing e de vendas, incluindo gestão de leads, agendamento, contratos digitais e ferramentas de recrutamento.',
-        'Entreguei três grandes redesenhos da plataforma, o mais recente em outubro de 2026, modernizando o frontend, o backend e a interface de administração.',
+        'Entreguei três grandes redesenhos da plataforma, modernizando o frontend, o backend e a interface de administração.',
         'Resolvi condições de corrida críticas em reservas usando transações atómicas do Django e Celery, introduzindo também monitorização de serviços, auditoria de crédito e melhor visibilidade de crédito.',
-        'Continuo a prestar consultoria independente ao resort desde novembro de 2021.',
       ],
     },
     pwd: {
