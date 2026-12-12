@@ -11,6 +11,9 @@ function getInitialTheme(): Theme {
   } catch {
     // localStorage unavailable (private browsing, etc.) — fall through to system preference
   }
+  if (typeof window === 'undefined') {
+    return 'light';
+  }
   const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
   return systemPrefersDark ? 'dark' : 'light';
 }

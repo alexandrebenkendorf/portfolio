@@ -7,6 +7,14 @@ import { pt } from './pt';
 export type Language = 'en' | 'pt';
 
 function getInitialLanguage(): Language {
+  if (typeof window === 'undefined') {
+    // Server-side render pass (see scripts/prerender.ts) — the script sets the
+    // locale explicitly via i18n.changeLanguage() before rendering each page.
+    return 'en';
+  }
+  if (window.location.pathname.startsWith('/pt')) {
+    return 'pt';
+  }
   try {
     const saved = localStorage.getItem('language');
     if (saved === 'en' || saved === 'pt') {
