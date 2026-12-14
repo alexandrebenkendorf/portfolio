@@ -79,7 +79,7 @@ export const en = {
     nmbrs: {
       dateRange: 'Oct 2025 — Now',
       title: 'Senior Frontend Developer',
-      companyMeta: '· NL · Visma · via Devoteam',
+      companyMeta: '· NL · Visma · Contract via Devoteam',
       description:
         'Technical reference across five engineering teams, leading the move to a Module Federation microfrontend architecture.',
       bullets: [
@@ -93,7 +93,7 @@ export const en = {
     economic: {
       dateRange: 'Oct 2024 — Oct 2025',
       title: 'Senior Frontend Developer',
-      companyMeta: '· DK · Visma · via Devoteam',
+      companyMeta: '· DK · Visma · Contract via Devoteam',
       description:
         'Frontend technical lead building a new payroll platform from the ground up for this Visma Group company.',
       bullets: [
@@ -106,7 +106,7 @@ export const en = {
     vodafone: {
       dateRange: 'Jun 2023 — Oct 2024',
       title: 'Senior Frontend Developer & UI/UX Designer',
-      companyMeta: '· UK · via Devoteam',
+      companyMeta: '· UK · Contract via Devoteam',
       description:
         'Rebuilt internal field-engineer tools and introduced a shared component system — cut new-app setup time by 90%.',
       bullets: [
@@ -129,7 +129,7 @@ export const en = {
     sky: {
       dateRange: 'Dec 2021 — Nov 2022',
       title: 'Senior Frontend Developer',
-      companyMeta: '· UK · via Innowave',
+      companyMeta: '· UK · Contract via Innowave',
       description:
         'Modernized broadband applications through TypeScript migration and accessibility improvements, running A/B tests with Dynamic Yield.',
       bullets: [

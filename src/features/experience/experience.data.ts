@@ -16,7 +16,7 @@ export const experience: ExperienceEntry[] = [
     dateRange: 'Oct 2025 — Now',
     title: 'Senior Frontend Developer',
     company: 'Nmbrs Reporting',
-    companyMeta: '· NL · Visma · via Devoteam',
+    companyMeta: '· NL · Visma · Contract via Devoteam',
     description:
       'Technical reference across five engineering teams, leading the move to a Module Federation microfrontend architecture.',
     tags: [
@@ -51,7 +51,7 @@ export const experience: ExperienceEntry[] = [
     dateRange: 'Oct 2024 — Oct 2025',
     title: 'Senior Frontend Developer',
     company: 'e-conomic',
-    companyMeta: '· DK · Visma · via Devoteam',
+    companyMeta: '· DK · Visma · Contract via Devoteam',
     description:
       'Frontend technical lead building a new payroll platform from the ground up for this Visma Group company.',
     tags: ['React', 'TypeScript', 'Vite', 'Vitest', 'React Testing Library', 'Figma', 'Git', 'CI/CD', 'Scrum'],
@@ -67,7 +67,7 @@ export const experience: ExperienceEntry[] = [
     dateRange: 'Jun 2023 — Oct 2024',
     title: 'Senior Frontend Developer & UI/UX Designer',
     company: 'Vodafone',
-    companyMeta: '· UK · via Devoteam',
+    companyMeta: '· UK · Contract via Devoteam',
     description:
       'Rebuilt internal field-engineer tools and introduced a shared component system — cut new-app setup time by 90%.',
     tags: [
@@ -112,7 +112,7 @@ export const experience: ExperienceEntry[] = [
     dateRange: 'Dec 2021 — Nov 2022',
     title: 'Senior Frontend Developer',
     company: 'Sky',
-    companyMeta: '· UK · via Innowave',
+    companyMeta: '· UK · Contract via Innowave',
     description:
       'Modernized broadband applications through TypeScript migration and accessibility improvements, running A/B tests with Dynamic Yield.',
     tags: [
