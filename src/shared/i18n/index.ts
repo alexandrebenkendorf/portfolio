@@ -8,7 +8,7 @@ export type Language = 'en' | 'pt';
 
 function getInitialLanguage(): Language {
   if (typeof window === 'undefined') {
-    // Server-side render pass (see scripts/prerender.ts) — the script sets the
+    // Server-side render pass (see src/entry-server.tsx) — the script sets the
     // locale explicitly via i18n.changeLanguage() before rendering each page.
     return 'en';
   }

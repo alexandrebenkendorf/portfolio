@@ -18,6 +18,16 @@ export function useLanguage() {
     } catch {
       // ignore write failures
     }
+    // Keep the URL in sync with the explicit choice: getInitialLanguage() reads the
+    // path on the next load, so without this a reload on /pt/ after switching to
+    // English would silently switch back to Portuguese.
+    const { pathname, search, hash } = window.location;
+    const isPtPath = pathname.startsWith('/pt');
+    if (next === 'pt' && !isPtPath) {
+      window.history.replaceState(null, '', `/pt/${search}${hash}`);
+    } else if (next === 'en' && isPtPath) {
+      window.history.replaceState(null, '', `/${search}${hash}`);
+    }
   };
 
   return { language, setLanguage };

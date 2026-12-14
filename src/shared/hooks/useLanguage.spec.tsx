@@ -40,4 +40,14 @@ describe('useLanguage', () => {
     expect(document.documentElement.lang).toBe('pt');
     expect(localStorage.getItem('language')).toBe('pt');
   });
+
+  it('should move the URL to /pt/ when switching to Portuguese', async () => {
+    render(<TestComponent />);
+
+    await act(async () => {
+      screen.getByRole('button', { name: /switch to pt/i }).click();
+    });
+
+    expect(window.location.pathname).toBe('/pt/');
+  });
 });
